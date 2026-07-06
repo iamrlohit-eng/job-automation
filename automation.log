@@ -1,0 +1,70 @@
+2026-07-06 20:45:39,072 - INFO - Starting job automation workflow
+2026-07-06 20:45:39,073 - INFO - Reusing existing LinkedIn session state from D:\vs_code\job\job_automation\session\linkedin_state.json
+2026-07-06 20:46:30,062 - INFO - Discovered 0 visible jobs
+2026-07-06 20:46:30,063 - INFO - Dry run enabled; Gmail sending was skipped
+2026-07-06 20:46:38,990 - INFO - Starting job automation workflow
+2026-07-06 20:46:38,991 - INFO - Reusing existing LinkedIn session state from D:\vs_code\job\job_automation\session\linkedin_state.json
+2026-07-06 20:47:11,891 - INFO - Discovered 0 visible jobs
+2026-07-06 20:47:11,892 - INFO - Dry run enabled; Gmail sending was skipped
+2026-07-06 20:48:06,184 - INFO - Starting job automation workflow
+2026-07-06 20:48:06,185 - INFO - Reusing existing LinkedIn session state from D:\vs_code\job\job_automation\session\linkedin_state.json
+2026-07-06 20:48:38,176 - INFO - Discovered 0 visible jobs
+2026-07-06 20:48:38,177 - INFO - Dry run enabled; Gmail sending was skipped
+2026-07-06 20:51:51,061 - INFO - Starting job automation workflow
+2026-07-06 20:51:54,919 - INFO - No valid LinkedIn session state found; starting manual login
+2026-07-06 20:52:34,468 - INFO - Starting job automation workflow
+2026-07-06 20:52:38,564 - INFO - No valid LinkedIn session state found; starting manual login
+2026-07-06 20:54:59,384 - WARNING - LinkedIn login confirmation timed out; proceeding with the existing context
+2026-07-06 20:55:34,969 - INFO - Discovered 61 visible jobs
+2026-07-06 20:55:34,970 - INFO - Dry run enabled; Gmail sending was skipped
+2026-07-06 20:55:42,330 - WARNING - LinkedIn login confirmation timed out; proceeding with the existing context
+2026-07-06 20:56:16,032 - INFO - Discovered 61 visible jobs
+2026-07-06 20:56:16,033 - INFO - Dry run enabled; Gmail sending was skipped
+2026-07-06 21:01:07,480 - INFO - Starting job automation workflow
+2026-07-06 21:01:08,887 - INFO - No valid LinkedIn session state found; starting manual login
+2026-07-06 21:01:11,256 - INFO - LinkedIn page updated to https://www.linkedin.com/login
+2026-07-06 21:02:25,616 - INFO - Starting job automation workflow
+2026-07-06 21:02:27,128 - INFO - No valid LinkedIn session state found; starting manual login
+2026-07-06 21:02:29,504 - INFO - LinkedIn page updated to https://www.linkedin.com/login
+2026-07-06 21:05:29,563 - WARNING - LinkedIn login confirmation timed out; proceeding with the existing context
+2026-07-06 21:06:08,631 - INFO - Discovered 61 visible jobs
+2026-07-06 21:06:08,632 - INFO - Dry run enabled; Gmail sending was skipped
+2026-07-06 21:06:23,615 - INFO - Starting job automation workflow
+2026-07-06 21:06:25,548 - INFO - No valid LinkedIn session state found; starting manual login
+2026-07-06 21:06:28,218 - INFO - LinkedIn page updated to https://www.linkedin.com/login
+2026-07-06 21:09:28,329 - WARNING - LinkedIn login confirmation timed out; proceeding with the existing context
+2026-07-06 21:09:50,534 - WARNING - A layout change interrupted job-card parsing: Locator.get_attribute: Target page, context or browser has been closed
+Call log:
+  - waiting for locator("a[href*='/jobs/view/']").first
+
+2026-07-06 21:09:50,538 - WARNING - A layout change interrupted job-card parsing: Locator.count: Target page, context or browser has been closed
+2026-07-06 21:09:50,541 - WARNING - A layout change interrupted job-card parsing: Locator.count: Target page, context or browser has been closed
+2026-07-06 21:09:50,546 - WARNING - A layout change interrupted job-card parsing: Locator.count: Target page, context or browser has been closed
+2026-07-06 21:09:50,550 - WARNING - A layout change interrupted job-card parsing: Locator.count: Target page, context or browser has been closed
+2026-07-06 21:09:50,555 - INFO - Discovered 8 visible jobs
+2026-07-06 21:09:50,556 - INFO - Dry run enabled; Gmail sending was skipped
+2026-07-06 21:10:51,036 - INFO - Starting job automation workflow
+2026-07-06 21:10:52,656 - INFO - No valid LinkedIn session state found; starting manual login
+2026-07-06 21:10:55,074 - INFO - LinkedIn page updated to https://www.linkedin.com/login
+2026-07-06 21:13:55,124 - WARNING - LinkedIn login confirmation timed out; proceeding with the existing context
+2026-07-06 21:14:37,890 - INFO - Discovered 17 visible jobs
+2026-07-06 21:14:37,891 - INFO - Dry run enabled; Gmail sending was skipped
+2026-07-06 21:17:40,645 - INFO - Starting job automation workflow
+2026-07-06 21:17:42,214 - INFO - No valid LinkedIn session state found; starting manual login
+2026-07-06 21:17:44,926 - INFO - LinkedIn page updated to https://www.linkedin.com/login
+2026-07-06 21:27:50,016 - INFO - Starting job automation workflow
+2026-07-06 21:27:51,747 - INFO - No valid LinkedIn session state found; starting manual login
+2026-07-06 21:27:53,372 - INFO - LinkedIn page updated to https://www.linkedin.com/login
+2026-07-06 21:31:08,175 - INFO - Starting job automation workflow
+2026-07-06 21:31:09,777 - INFO - No valid LinkedIn session state found; starting manual login
+2026-07-06 21:31:12,171 - INFO - LinkedIn page updated to https://www.linkedin.com/login
+2026-07-06 21:34:12,233 - WARNING - LinkedIn login confirmation timed out; proceeding with the existing context
+2026-07-06 21:35:24,269 - WARNING - Unable to enrich https://www.linkedin.com/jobs/view/4433788952/?eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=dqTaFPglRTEh4zZVIRNcyg%3D%3D&trackingId=x1AvKydu9gw7G0o22mzeUw%3D%3D&trk=flagship3_search_srp_jobs with recruiter email: Locator.inner_text: Target page, context or browser has been closed
+2026-07-06 21:37:39,585 - INFO - Starting job automation workflow
+2026-07-06 21:37:41,621 - INFO - No valid LinkedIn session state found; starting manual login
+2026-07-06 21:37:45,612 - INFO - LinkedIn page updated to https://www.linkedin.com/login
+2026-07-06 21:38:45,659 - WARNING - LinkedIn login confirmation timed out; proceeding with the existing context
+2026-07-06 21:41:49,075 - INFO - Starting job automation workflow
+2026-07-06 21:41:50,700 - INFO - No valid LinkedIn session state found; starting manual login
+2026-07-06 21:41:52,859 - INFO - LinkedIn page updated to https://www.linkedin.com/login
+2026-07-06 21:42:52,880 - WARNING - LinkedIn login confirmation timed out; proceeding with the existing context

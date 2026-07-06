@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.env
+session/
+credentials/credentials.json
+credentials/token.json
+jobs.csv
+automation.log
